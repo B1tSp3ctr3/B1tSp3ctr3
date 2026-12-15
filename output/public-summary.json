@@ -1,0 +1,51 @@
+{
+  "username": "B1tSp3ctr3",
+  "repository_count": 5,
+  "total_code_lines": 4060,
+  "languages": [
+    {
+      "name": "Bourne Shell",
+      "code_lines": 119
+    },
+    {
+      "name": "C",
+      "code_lines": 78
+    },
+    {
+      "name": "C/C++ Header",
+      "code_lines": 5
+    },
+    {
+      "name": "DOS Batch",
+      "code_lines": 71
+    },
+    {
+      "name": "Gradle",
+      "code_lines": 157
+    },
+    {
+      "name": "JavaScript",
+      "code_lines": 3242
+    },
+    {
+      "name": "Kotlin",
+      "code_lines": 77
+    },
+    {
+      "name": "Lua",
+      "code_lines": 260
+    },
+    {
+      "name": "Objective-C",
+      "code_lines": 7
+    },
+    {
+      "name": "Objective-C++",
+      "code_lines": 42
+    },
+    {
+      "name": "ProGuard",
+      "code_lines": 2
+    }
+  ]
+}

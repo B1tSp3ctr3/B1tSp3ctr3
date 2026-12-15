@@ -15,4 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!-- PUBLIC CODE STATS START -->
+Public, non-fork repositories owned by [@B1tSp3ctr3](https://github.com/B1tSp3ctr3): **5**
+
+| Language | Code lines |
+| --- | ---: |
+| JavaScript | 3,242 |
+| Others | 818 |
+| **Total** | **4,060** |
 <!-- PUBLIC CODE STATS END -->
