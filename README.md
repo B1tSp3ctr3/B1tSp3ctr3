@@ -20,6 +20,6 @@ Public, non-fork repositories owned by [@B1tSp3ctr3](https://github.com/B1tSp3ct
 | Language | Code lines |
 | --- | ---: |
 | JavaScript | 3,242 |
-| Others | 1,055 |
-| **Total** | **4,297** |
+| Others | 1,113 |
+| **Total** | **4,355** |
 <!-- PUBLIC CODE STATS END -->
